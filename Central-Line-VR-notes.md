@@ -2,7 +2,7 @@
 
 ## Development instructions
 
-## Discovery: similar projects
+## Similar projects
 * [commercial: simulation](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
 * [academic: training](https://github.com/doughtmw/AR-Ultrasound-Training)
 * [academic: training](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
@@ -10,8 +10,8 @@
 * [commercial: sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
 * [commercial: sim SDK](https://github.com/philips-software/ius-libiuf)
 
-## Discovery: deployment
-https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/
+## Helpful docs
+[Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
 
 ## Background: recent work
 * Agrawal et al., “Scene Editing as Teleoperation”; 
