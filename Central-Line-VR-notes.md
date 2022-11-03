@@ -2,13 +2,15 @@
 
 ## Development instructions
 
-## Similar projects
-* [commercial: simulation](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
-* [academic: training](https://github.com/doughtmw/AR-Ultrasound-Training)
-* [academic: training](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
-* [commercial: simulation](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
-* [commercial: sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
-* [commercial: sim SDK](https://github.com/philips-software/ius-libiuf)
+## Reference projects
+* Academic
+  * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
+  * [training project](https://github.com/doughtmw/AR-Ultrasound-Training)
+  * [training project](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
+* Commercial
+  * [Philips sim](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
+  * [Philips sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
+  * [Philips sim SDK](https://github.com/philips-software/ius-libiuf)
 
 ## Helpful docs
 [Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
