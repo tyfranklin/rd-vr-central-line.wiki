@@ -13,6 +13,9 @@
   * [Philips sim SDK](https://github.com/philips-software/ius-libiuf)
 
 ## Helpful docs
+
+[Rudimentary ultrasound sim custom shader](https://avangarde-software.com/ultrasound-simulation-with-shaders/)
+
 [Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
 
 ## Background: recent work
