@@ -3,7 +3,11 @@
 ## Development instructions
 
 ## Discovery: similar projects
-
+* https://github.com/doughtmw/AR-Ultrasound-Training
+* https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator
+* http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html
+* https://github.com/Lyla-M/UnityOpenIGTLink
+* https://github.com/philips-software/ius-libiuf
 
 ## Background: recent work
 * Agrawal et al., “Scene Editing as Teleoperation”; 
