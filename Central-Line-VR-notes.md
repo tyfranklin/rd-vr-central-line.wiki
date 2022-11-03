@@ -9,6 +9,9 @@
 * https://github.com/Lyla-M/UnityOpenIGTLink
 * https://github.com/philips-software/ius-libiuf
 
+## Discovery: deployment
+https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/
+
 ## Background: recent work
 * Agrawal et al., “Scene Editing as Teleoperation”; 
 * Elvezio et al., “Hybrid UIs for Music Exploration in AR and VR”; 
