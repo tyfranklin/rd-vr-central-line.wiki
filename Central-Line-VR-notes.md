@@ -4,6 +4,7 @@
 
 ## Reference projects
 * Academic
+  * [example of phantom scatterer generation](https://github.com/ingle/ultrasound-simulation)
   * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
   * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
   * [training project](https://github.com/doughtmw/AR-Ultrasound-Training)
