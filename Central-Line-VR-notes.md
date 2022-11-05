@@ -4,6 +4,7 @@
 
 ## Reference projects
 * Academic
+  * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
   * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
   * [training project](https://github.com/doughtmw/AR-Ultrasound-Training)
   * [training project](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
