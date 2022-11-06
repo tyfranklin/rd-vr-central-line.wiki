@@ -1,6 +1,8 @@
-## Demo instructions
+## Abstract
 
-## Development instructions
+## Demo quickstart
+
+## Dev setup
 
 ## Reference projects
 * Academic
@@ -17,6 +19,13 @@
   * [Philips sim](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
   * [Philips sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
   * [Philips sim SDK](https://github.com/philips-software/ius-libiuf)
+
+## Submission deadlines
+* Conferences:
+  * IEEE VR 2023: http://ieeevr.org/2023/
+  * SIGGRAPH 2023: https://s2023.siggraph.org
+  * ISMAR 2023: https://www.ismar2023.org
+* Journals:
 
 ## Helpful docs
 
