@@ -6,7 +6,8 @@
 * Academic
   * [example of phantom scatterer generation](https://github.com/ingle/ultrasound-simulation)
   * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
-  * [b-mode images using k-wave in octave](https://github.com/jdesbonnet/experiments_with_k-Wave/blob/master/examples/example_us_bmode_linear_transducer.m)
+  * [k-wave b-mode image linear transducer example helpfile](https://github.com/wme7/Aero-matlab/blob/master/K-wave/k-Wave/helpfiles/example_us_bmode_linear_transducer.html)
+  * [k-wave example in octave](https://github.com/jdesbonnet/experiments_with_k-Wave/blob/master/examples/example_us_bmode_linear_transducer.m)
   * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
   * [training project](https://github.com/doughtmw/AR-Ultrasound-Training)
   * [training project](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
