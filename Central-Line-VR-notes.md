@@ -11,6 +11,7 @@
   * [training project](https://github.com/doughtmw/AR-Ultrasound-Training)
   * [training project](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
 * Commercial
+  * [example of commercial ultrasound training app for quest](https://www.oculus.com/experiences/quest/3672461322863683/)
   * [k-wave b-mode image linear transducer example helpfile](https://github.com/wme7/Aero-matlab/blob/master/K-wave/k-Wave/helpfiles/example_us_bmode_linear_transducer.html)
   * [k-wave example in octave](https://github.com/jdesbonnet/experiments_with_k-Wave/blob/master/examples/example_us_bmode_linear_transducer.m)
   * [Philips sim](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
@@ -23,41 +24,16 @@
 
 [Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
 
-## Background: recent work
-* Agrawal et al., “Scene Editing as Teleoperation”; 
-* Elvezio et al., “Hybrid UIs for Music Exploration in AR and VR”; 
-* Elvezio et al., “Collaborative Exploration of Urban Data in Virtual and Augmented Reality”; 
-* Elvezio et al., “Collaborative Virtual Reality for Low-Latency Interaction”; 
-* Elvezio et al., “Travel in Large-Scale Head-Worn VR”; 
-* Elvezio, Sukan, and Feiner, “Mercury”; 
-* Elvezio et al., “Remote Collaboration in AR and VR Using Virtual Replicas”; 
-* Feiner, “SYSTEMS AND METHODS FOR AUGMENTED REALITY GUIDANCE”; 
-* Feiner, “SIGCHI Lifetime Research Award Talk-Seeing Past Looking Forward”; 
-* Furuya et al., “Augmented Reality Task Guidance for International Space Station Stowage Operations”; 
-* Goetschel et al., “COVIZ”; 
-* Grinshpoon et al., “Hands-Free Interaction for Augmented Reality in Vascular Interventions”; 
-* Grinshpoon et al., “Hands-Free Augmented Reality for Vascular Interventions”; 
-* Grossman et al., “Leveraging Patient-Reported Outcomes Using Data Visualization”; 
-* He et al., “Augmented Reality Guidance for Configuring an Anesthesia Machine to Serve as a Ventilator for COVID-19 Patients”; 
-* Kohen, Elvezio, and Feiner, “MiXR”; 
-* Kohen, Elvezio, and Feiner, “HoloFight”; 
-* Krichenbauer et al., “Evaluating the Effect of Positional Head-Tracking on Task Performance in 3D Modeling User Interfaces”; 
-* Krosl et al., “ICthroughVR”; 
-* Krosl et al., “XREye”; Ling et al., “A Hybrid RTK GNSS and SLAM Outdoor Augmented Reality System”; 
-* Liu et al., “Using Multi-Level Precueing to Improve Performance in Path-Following Tasks in Virtual Reality”; 
-* Liu, Tversky, and Feiner, “Precueing Object Placement and Orientation for Manual Tasks in Augmented Reality”; 
-* Liu, Tversky, and Feiner, “A Testbed for Exploring Multi-Level Precueing in Augmented Reality”; 
-* Miau and Feiner, “SpaceTokens”; N and Feiner, “Synesthesia AR”; 
-* Sadri et al., “Manipulating 3D Anatomic Models in Augmented Reality”; 
-* Sanchawala, Dimofte, and Feiner, “A Location-Triggered Augmented Reality Walking Tour Using Snap Spectacles 2021”; 
-* Sappenfield et al., “A Comparison of Central Venous Access to the Internal Jugular Vein and Two Standard Approaches to the Subclavian Vein”; 
-* Smith et al., “Gaze Locking”; 
-* Treat, Maniker, and Kessler, “182 All Clear! Virtual Reality Defibrillator Training For Medical Students Is Feasible, Liked, and Improves Perceived Knowledge, Comfort, and Skills”; 
-* Trepkowski et al., “The Effect of Narrow Field of View and Information Density on Visual Search Performance in Augmented Reality”; 
-* Zhao et al., “Mitigation of VR Sickness during Locomotion with a Motion-Based Dynamic Vision Modulator”; 
-* Zhao et al., “Designing AR Visualizations to Facilitate Stair Navigation for People with Low Vision.”
+## Citations: paper only
+[1] O. Goksel and S. E. Salcudean, “Fast B-Mode Ultrasound Image Simulation of Deformed Tissue,” in 2007 29th Annual International Conference of the IEEE Engineering in Medicine and Biology Society, Lyon, France, Aug. 2007, pp. 87–90. doi: [10.1109/IEMBS.2007.4352229](https://doi.org/10.1109/IEMBS.2007.4352229).
 
-## Citations
+[2] A. Liu, F. Tendick, K. Cleary, and C. Kaufmann, “A Survey of Surgical Simulation: Applications, Technology, and Education,” Presence: Teleoperators & Virtual Environments, vol. 12, no. 6, pp. 599–614, Dec. 2003, doi: [10.1162/105474603322955905](https://doi.org/10.1162/105474603322955905).
+
+[3] C. Pinter et al., “SlicerVR for Medical Intervention Training and Planning in Immersive Virtual Reality,” IEEE Trans. Med. Robot. Bionics, vol. 2, no. 2, pp. 108–117, May 2020, doi: [10.1109/TMRB.2020.2983199](https://doi.org/10.1109/TMRB.2020.2983199).
+
+[4] N.-J. Sung, M. S. Kim, M. Hong, and Y.-J. Choi, “GPU-Based Parallel Collision Detection for Deformable Objects,” KIPS Transactions on Software and Data Engineering, vol. 7, no. 1, pp. 25–32, Jan. 2018, doi: [10.3745/KTSDE.2018.7.1.25](https://doi.org/10.3745/KTSDE.2018.7.1.25).
+
+## Citations: CGUI recent
 
 [1] S. Agrawal, Y. Li, J.-S. Liu, S. K. Feiner, and S. Song, “Scene Editing as Teleoperation: A Case Study in 6DoF Kit Assembly.” arXiv, Aug. 02, 2022. Accessed: Nov. 01, 2022. [Online]. Available: http://arxiv.org/abs/2110.04450
 
