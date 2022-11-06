@@ -7,11 +7,9 @@
 git clone --recurse-submodules -j8 git://github.com/tyfranklin/rd-vr-residency.git ResidencyVR
 cd ResidencyVR
 ```
-Unity setup 2022.2.0b13 (todo: steps)
-
-Headset setup (todo: quest 1 steps)
-
-Project init (todo: steps)
+- Unity setup 2022.2.0b13 (todo: steps)
+- Headset setup (todo: quest 1 steps)
+- Project init (todo: steps)
 
 ## Reference projects
 * Academic
