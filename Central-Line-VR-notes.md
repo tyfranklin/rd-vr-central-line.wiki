@@ -3,6 +3,16 @@
 ## Demo quickstart
 
 ## Dev setup
+```sh
+git clone --recurse-submodules -j8 git://github.com/tyfranklin/rd-vr-residency.git ResidencyVR
+cd ResidencyVR
+```
+Install Unity
+
+Setup headset
+
+Initialize project
+
 
 ## Reference projects
 * Academic
