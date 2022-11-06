@@ -4,14 +4,14 @@
 
 ## Reference projects
 * Academic
-  * [example of phantom scatterer generation](https://github.com/ingle/ultrasound-simulation)
   * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
-  * [k-wave b-mode image linear transducer example helpfile](https://github.com/wme7/Aero-matlab/blob/master/K-wave/k-Wave/helpfiles/example_us_bmode_linear_transducer.html)
-  * [k-wave example in octave](https://github.com/jdesbonnet/experiments_with_k-Wave/blob/master/examples/example_us_bmode_linear_transducer.m)
+  * [example of phantom scatterer generation](https://github.com/ingle/ultrasound-simulation)
   * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
   * [training project](https://github.com/doughtmw/AR-Ultrasound-Training)
   * [training project](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
 * Commercial
+  * [k-wave b-mode image linear transducer example helpfile](https://github.com/wme7/Aero-matlab/blob/master/K-wave/k-Wave/helpfiles/example_us_bmode_linear_transducer.html)
+  * [k-wave example in octave](https://github.com/jdesbonnet/experiments_with_k-Wave/blob/master/examples/example_us_bmode_linear_transducer.m)
   * [Philips sim](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
   * [Philips sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
   * [Philips sim SDK](https://github.com/philips-software/ius-libiuf)
