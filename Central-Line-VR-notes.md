@@ -12,13 +12,6 @@ cd ResidencyVR
 - Project init (todo: steps)
 
 ## Reference projects
-* Academic
-  * [ultrasound cannulation sim](https://amuscariaapps.itch.io/usim)
-  * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
-  * [example of phantom scatterer generation](https://github.com/ingle/ultrasound-simulation)
-  * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
-  * [webcam-based training](https://github.com/doughtmw/AR-Ultrasound-Training)
-  * [magicleap AR training](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
 * Commercial
   * [example of commercial ultrasound training app for quest](https://www.oculus.com/experiences/quest/3672461322863683/)
   * [k-wave b-mode image linear transducer example helpfile](https://github.com/wme7/Aero-matlab/blob/master/K-wave/k-Wave/helpfiles/example_us_bmode_linear_transducer.html)
@@ -26,6 +19,13 @@ cd ResidencyVR
   * [Philips sim](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
   * [Philips sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
   * [Philips sim SDK](https://github.com/philips-software/ius-libiuf)
+* Academic
+  * [ultrasound cannulation sim](https://amuscariaapps.itch.io/usim)
+  * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
+  * [example of phantom scatterer generation](https://github.com/ingle/ultrasound-simulation)
+  * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
+  * [webcam-based training](https://github.com/doughtmw/AR-Ultrasound-Training)
+  * [magicleap AR training](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
 
 ## Submission deadlines
 * Conferences:
