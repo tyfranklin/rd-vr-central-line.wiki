@@ -11,8 +11,8 @@ cd ResidencyVR
 - Headset setup (todo: quest 1 steps)
 - Project init (todo: steps)
 
-## Procedure
-[![Seldinger method procedural description](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM "Seldinger method")
+## Seldinger method
+[![Seldinger method procedural video link](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM "Go to Seldinger method video")
 
 
 ## Reference projects
