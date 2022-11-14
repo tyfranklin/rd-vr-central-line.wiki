@@ -12,7 +12,7 @@ cd ResidencyVR
 - Project init (todo: steps)
 
 ## Procedure
-[![Seldinger method description](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM)
+[![Seldinger method procedural description](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM "Seldinger method")
 
 
 ## Reference projects
