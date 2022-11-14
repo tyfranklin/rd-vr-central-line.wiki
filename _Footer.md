@@ -1,1 +1,1 @@
-Copyright &copy; Tyler Franklin. All rights reserved.
+Copyright &copy; Computer Graphics and User Interface Laboratory of Columbia University. All rights reserved.
