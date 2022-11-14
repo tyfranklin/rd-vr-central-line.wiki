@@ -11,6 +11,10 @@ cd ResidencyVR
 - Headset setup (todo: quest 1 steps)
 - Project init (todo: steps)
 
+## Procedure
+[![Seldinger method description](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM)
+
+
 ## Reference projects
 * Commercial
   * [example of commercial ultrasound training app for quest](https://www.oculus.com/experiences/quest/3672461322863683/)
