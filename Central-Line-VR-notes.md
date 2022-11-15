@@ -11,9 +11,13 @@ cd ResidencyVR
 - Headset setup (todo: quest 1 steps)
 - Project init (todo: steps)
 
-## Seldinger method
-[![Seldinger method procedural video link](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM "Go to Seldinger method video")
+## Procedure
 
+Seldinger method, recommended (Mt Sinai)
+[![Older procedural training video from US](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM "Go to Seldinger method video 1")
+
+More recent with minor alterations (Royal Berkshire)
+[![Newer procedural training video from UK](https://img.youtube.com/vi/HuJzn_PF118/0.jpg)](https://www.youtube.com/watch?v=HuJzn_PF118 "Go to Seldinger method video 2")
 
 ## Reference projects
 * Commercial
