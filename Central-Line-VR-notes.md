@@ -13,10 +13,12 @@ cd ResidencyVR
 
 ## Procedure
 
-Seldinger method, recommended (Mt Sinai)
+Seldinger method, recommended video (US, Mt Sinai)
+
 [![Older procedural training video from US](https://img.youtube.com/vi/coEpM7IBzsM/0.jpg)](https://www.youtube.com/watch?v=coEpM7IBzsM "Go to Seldinger method video 1")
 
-More recent with minor alterations (Royal Berkshire)
+More recent example, minor updates (UK, Royal Berkshire)
+
 [![Newer procedural training video from UK](https://img.youtube.com/vi/HuJzn_PF118/0.jpg)](https://www.youtube.com/watch?v=HuJzn_PF118 "Go to Seldinger method video 2")
 
 ## Reference projects
