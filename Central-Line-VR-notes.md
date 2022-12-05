@@ -46,7 +46,7 @@ More recent example, minor updates (UK, Royal Berkshire)
 
 ## Helpful docs
 
-[Rudimentary ultrasound sim custom shader](https://avangarde-software.com/ultrasound-simulation-with-shaders/)
+[Rudimentary ultrasound sim custom shader](https://avangarde-software.com/ultrasound-simulation-with-shaders/) (Note: this method uses slices from a 3DTexture object which requires static orientation of the transducer.)
 
 [Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
 
