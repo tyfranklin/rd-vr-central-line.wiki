@@ -29,6 +29,7 @@ More recent example, minor updates (UK, Royal Berkshire)
   * [Philips sim](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/ProcedureUltrasoundSimulation.html)
   * [Philips sim unity plugin](https://github.com/Lyla-M/UnityOpenIGTLink)
   * [Philips sim SDK](https://github.com/philips-software/ius-libiuf)
+  * [UFCSSALT mixed sim central line trainer](https://www.youtube.com/watch?v=P6yU7Uzwuvo)
 * Academic
   * [ultrasound cannulation sim](https://amuscariaapps.itch.io/usim)
   * [ultrasound sim using deformable mesh](https://github.com/Blito/burgercpp)
@@ -36,6 +37,7 @@ More recent example, minor updates (UK, Royal Berkshire)
   * [cardiac unity webgl sim](http://echosimulator.s3-website.ca-central-1.amazonaws.com)
   * [webcam-based training](https://github.com/doughtmw/AR-Ultrasound-Training)
   * [magicleap AR training](https://github.com/hoodlm/affordable-medical-ultrasound-training-simulator)
+
 
 ## Submission deadlines
 * Conferences:
@@ -49,6 +51,32 @@ More recent example, minor updates (UK, Royal Berkshire)
 [Rudimentary ultrasound sim custom shader](https://avangarde-software.com/ultrasound-simulation-with-shaders/) (Note: this method uses slices from a 3DTexture object which requires static orientation of the transducer.)
 
 [Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
+
+## References: exploratory
+
+[Rendering: volume surface](https://miccai-sb.github.io/materials/Submission3_Volume%20and%20Surface%20Rendering%20%20of%203D%20Medical%20Datasets%20in%20Unity.pdf)
+
+[Rendering: real-time ultrasound shading](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch40.html)
+
+[Rendering: example, Organon educational sim](https://www.youtube.com/watch?v=VDK4J1fYS54)
+
+[Rendering: MRI scan volume slice render](https://www.youtube.com/watch?v=-MSC1rahZH8#dialog)
+
+[Rendering: library, volume render pro](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/volume-viewer-pro-83185)
+
+[Rendering: library, easy volume renderer](https://assetstore.unity.com/packages/vfx/shaders/easy-volume-renderer-192890#description)
+
+[Voxelized ultrasound images, "cards in a deck"](https://www.youtube.com/watch?v=0-92hatFap0&t=53s)
+
+Content dev: easier 3D ultrasound scanning ([hackaday article](https://hackaday.com/2017/11/06/turn-medical-imaging-from-2d-into-3d-with-just-10/), [duke article](https://physicians.dukehealth.org/articles/microchip-turns-2-d-ultrasound-machines-3-d-imaging-devices))
+
+[Offshoot feat: phantom-based MR training](https://hackaday.com/2016/01/27/augmented-reality-ultrasound/)
+
+[Offshoot feat: kits for at-home ultrasound training](https://hackaday.com/2016/04/12/a-developers-kit-for-medical-ultrasound/)
+
+[Assets source: Visible Human Project](https://www.nlm.nih.gov/research/visible/visible_human.html)
+
+[Best practices for Unity modularization](https://erdiizgi.com/why-modular-game-development-and-how-to-do-it-with-unity/)
 
 ## Citations: paper only
 [1] O. Goksel and S. E. Salcudean, “Fast B-Mode Ultrasound Image Simulation of Deformed Tissue,” in 2007 29th Annual International Conference of the IEEE Engineering in Medicine and Biology Society, Lyon, France, Aug. 2007, pp. 87–90. doi: [10.1109/IEMBS.2007.4352229](https://doi.org/10.1109/IEMBS.2007.4352229).
