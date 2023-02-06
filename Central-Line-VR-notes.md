@@ -52,6 +52,8 @@ More recent example, minor updates (UK, Royal Berkshire)
 
 [Quest deployment](https://developer.oculus.com/blog/development-automation-how-to-prioritize-best-practices/)
 
+[Unity VFX toolbox sequencer](https://forum.unity.com/threads/release-thread-vfx-toolbox-image-sequencer.438465/)
+
 ## References: exploratory
 
 [Rendering: volume surface](https://miccai-sb.github.io/materials/Submission3_Volume%20and%20Surface%20Rendering%20%20of%203D%20Medical%20Datasets%20in%20Unity.pdf)
@@ -77,6 +79,8 @@ Content dev: easier 3D ultrasound scanning ([hackaday article](https://hackaday.
 [Assets source: Visible Human Project](https://www.nlm.nih.gov/research/visible/visible_human.html)
 
 [Best practices for Unity modularization](https://erdiizgi.com/why-modular-game-development-and-how-to-do-it-with-unity/)
+
+[Example 3D texture import](https://neil.fraser.name/news/2007/11/19/)
 
 ## Citations: paper only
 [1] O. Goksel and S. E. Salcudean, “Fast B-Mode Ultrasound Image Simulation of Deformed Tissue,” in 2007 29th Annual International Conference of the IEEE Engineering in Medicine and Biology Society, Lyon, France, Aug. 2007, pp. 87–90. doi: [10.1109/IEMBS.2007.4352229](https://doi.org/10.1109/IEMBS.2007.4352229).
